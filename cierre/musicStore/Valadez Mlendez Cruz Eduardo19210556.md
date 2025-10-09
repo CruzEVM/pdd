@@ -370,11 +370,11 @@ namespace MusicStoreRefactor
 
 ## 5. Diagramas UML
 
-![UML Refactor](./docs/img/uml-refactor.png)  
+![UML Refactor](./docs/img/MusicStoreSNFactorizar.png)  
 *Figura 1. Diagrama UML de la versión original.*
 
 
-![UML Refactor](./docs/img/uml-refactor.png)  
+![UML Refactor](./docs/img/MusicStoreFactorizado.png)  
 *Figura 2. Diagrama UML de la versión refactorizada.*
 
 ---
